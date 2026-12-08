@@ -5,3 +5,12 @@ class Main{
         System.out.print("NGP \"CS\" batch");
     }
 }
+2.USING SCANNER:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        System.out.print(a%10);
+    }
+}
