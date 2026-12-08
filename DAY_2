@@ -5,7 +5,7 @@ class Main{
         System.out.print("NGP \"CS\" batch");
     }
 }
-2.USING SCANNER:
+2.USING SCANNER UNIT DIGIT:
 import java.util.*;
 class Main{
     public static void main(String[]args){
