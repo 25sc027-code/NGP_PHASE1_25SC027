@@ -2,6 +2,6 @@
 class Main{
     public static void main(String[]args){
         System.out.print("NANDHANA");
-        System.out.print("NGP "CS" batch");
+        System.out.print("NGP \"CS\" batch");
     }
 }
