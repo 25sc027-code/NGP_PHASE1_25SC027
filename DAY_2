@@ -14,3 +14,12 @@ class Main{
         System.out.print(a%10);
     }
 }
+3.TO GET FLOAT VALUE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        Float a=obj.nextFloat();
+        System.out.print("The given float number is: " +a);
+    }
+}
