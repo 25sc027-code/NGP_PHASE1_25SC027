@@ -186,3 +186,22 @@ class Main{
         System.out.println(ans);
   }
 }  
+13.OCCURANCE OF GIVEN NUMBER:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int count = 0;
+        int d=0;
+        while(a!=0){
+            d=a%10;
+            if(d==b){
+                count++;
+            }
+            a=a/10;
+        }
+        System.out.println(count);
+  }
+}  
