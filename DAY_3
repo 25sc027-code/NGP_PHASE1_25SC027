@@ -126,7 +126,7 @@ class Main{
     }
         
 }
-9.
+9.MULTIPLICATION TABLE WITHOUT USING (*):
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -140,7 +140,7 @@ class Main{
         }
     }    
 }
-10.count digit using while:
+10.COUNT DIGIT USING WHILE LOOP:
 import java.util.*;
 class Main{
     public static void main (String[] args) {
