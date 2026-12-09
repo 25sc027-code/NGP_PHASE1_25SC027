@@ -154,3 +154,19 @@ class Main{
         System.out.println(count);
     }    
 }
+11.SUM OF GIVEN NUMBERS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int sum = 0;
+        int d=0;
+        while(a!=0){
+            d=a%10;
+            sum=sum+d;
+            a=a/10;
+        }
+        System.out.println(sum);
+  }
+}  
