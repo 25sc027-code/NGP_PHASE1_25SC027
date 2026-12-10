@@ -117,3 +117,21 @@ class Main{
     }
         
 }       
+7.*****PATTERS***** BASE3 & BASE2 & BASE3:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner sc = new Scanner(System.in);
+        int n =sc.nextInt();
+        int row,col;
+        for(row=0;row<n;row++,System.out.println()){
+            for(col=0;col<n-row;col++)
+            System.out.print("*");
+            for(col=0;col<=row-1;col++)
+            System.out.print(" ");
+            for(col=0;col<n-row;col++)
+            System.out.print("*");
+        }
+    }
+        
+}       
