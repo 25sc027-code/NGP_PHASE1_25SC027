@@ -144,3 +144,16 @@ class Main{
     System.out.println(" Even count"+ evencount);
     System.out.println(" Odd count"+ oddcount);
 } }
+8.SWAPPING 2 VALUE WITHOUT USING 3rd VARIABLE & ARITHMETIC OPERATION:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a =  sc.nextInt();
+        int b = sc.nextInt();
+        a = a^b;
+        b = a^b;
+        a = a^b;
+        System.out.print(a +" ");
+        System.out.print(b +" ");
+} }
