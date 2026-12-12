@@ -63,3 +63,26 @@ class Main{
         System.out.print(c+" ");
     }
 }
+6.RIGHT ROTATION:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        int i,k,j;
+        for(i=0;i<n;i++){
+        arr[i]=sc.nextInt();
+        }
+        k=sc.nextInt();
+        for( i=0;i<k;i++){
+            int temp=arr[n-1];
+            for(j=n-2;j>=0;j--){
+                arr[j+1]=arr[j];
+            }
+            arr[0]=temp;
+        }
+        for(i=0;i<n;i++)
+        System.out.print(arr[i]+" ");
+    }
+}
