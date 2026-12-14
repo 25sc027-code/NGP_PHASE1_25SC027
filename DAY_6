@@ -1,3 +1,36 @@
+1. - finding the missing number in the sum of n natural numbers using array (LC - 268)
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int n =sc.nextInt();
+    int sum=0;
+    int arr[] =new int[n-1];
+    for(int i = 0; i<n-1; i++) {
+        arr[i] = sc.nextInt();
+        sum+=arr[i];
+    }
+    int Nsum=(n*(n+1))/2;
+    System.out.print("Missing number: " + (Nsum-sum));
+    }
+}
+
+2.- single number (LC - 136)
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int n =sc.nextInt();
+    int value=0;
+    int arr[] =new int[n];
+    for(int i = 0; i<n; i++) {
+        arr[i] = sc.nextInt();
+        value=value^i;
+    }
+    System.out.print("Single number: " + value);
+    }
+}
+
 3.2D ARRAY ELEMENTS:
 import java.util.*;
 class Main{
