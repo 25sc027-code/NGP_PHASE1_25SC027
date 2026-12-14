@@ -155,3 +155,29 @@ class Main{
             System.out.print(res.trim());
     }
 }
+12.APPEND STRING:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String a=sc.nextLine();
+        String b=sc.nextLine();
+        StringBuilder obj1=new StringBuilder(a);
+        obj1.append(b);
+        System.out.print(obj1);
+    }
+}
+
+13.DELETE STRING:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        StringBuilder obj1=new StringBuilder(s);
+        obj1.delete(a,b);
+        System.out.print(obj1);
+    }
+}
