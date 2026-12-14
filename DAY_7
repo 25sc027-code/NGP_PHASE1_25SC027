@@ -10,3 +10,17 @@ class Main{
         System.out.print(c);
     }
 }
+2.COUNT NUMBER OF WORDS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int n=0;
+        for(char ch:s.toCharArray()){
+            if(ch==' ')
+            n++;
+        }
+        System.out.print("No of words:"+(n+1));
+    }
+}
