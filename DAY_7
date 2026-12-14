@@ -181,3 +181,15 @@ class Main{
         System.out.print(obj1);
     }
 }
+14.USING DELETECharAt:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int a=sc.nextInt();
+        StringBuilder obj1=new StringBuilder(s);
+        obj1.deleteCharAt(a);
+        System.out.print(obj1);
+    }
+}
