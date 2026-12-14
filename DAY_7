@@ -38,3 +38,17 @@ class Main{
         System.out.print("vowels count:"+ n);
     }
 }
+4.COUNT VOWELS OF UPPERCASE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int n=0;
+        for(char ch:s.toCharArray()){
+            if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+            n++;
+        }
+        System.out.print("vowels count:"+ n);
+    }
+}
