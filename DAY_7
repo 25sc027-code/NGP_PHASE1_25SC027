@@ -52,3 +52,27 @@ class Main{
         System.out.print("vowels count:"+ n);
     }
 }
+5.UPPERCASE TO LOWERCASE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+          ch=(char)(ch+32);
+          System.out.print(ch);
+        }
+    }
+}
+6.LOWERCASE TO UPPERCASE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+          ch=(char)(ch-32);
+          System.out.print(ch);
+        }
+    }
+}
