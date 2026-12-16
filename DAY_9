@@ -70,7 +70,7 @@ class Main{
         obj1.display();
      }
 }
-SIMPLE INTEREST:
+5.SIMPLE INTEREST:
 import java.util.*;
 class Main{
      int p;
@@ -92,4 +92,27 @@ class Main{
         Main obj1=new Main(p,r,t);
         obj1.display();
      }
+}
+6.PERFECT SQUARE OR NOT A PERFECT SQUARE:
+import java.util.*;
+class Main{
+    static void ps(){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int x=0;
+        for(int i=0;i<n/2;i++){
+            if(i*i==0){
+                x=1;
+                System.out.print("Perfect Square");
+                break;
+            }
+        }
+        if(x==0){
+            System.out.print("Not a Perfect Square");
+        }
+    }
+    public static void main(String[]args){
+        Main obj=new Main();
+        obj.ps();
+    }
 }
