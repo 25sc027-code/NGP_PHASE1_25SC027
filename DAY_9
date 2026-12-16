@@ -1,1 +1,11 @@
-
+1.CONSTRUCTOR:
+class Main{
+     int rollno;
+     String name;
+     Main(){
+         System.out.printf(rollno+" "+name);
+     } 
+     public static void main (String[] args) {
+        Main obj=new Main();
+     }
+}
