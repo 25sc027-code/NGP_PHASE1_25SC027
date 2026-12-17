@@ -205,3 +205,47 @@ class Main{
         obj.simpleInterest();
     }
 }
+8.
+import java.util.*;
+class BankAccount {
+	private String AccountHolder;
+	private double balance;
+	BankAccount(String name,double Balance) {
+		this.AccountHolder=name;
+		if(balance>=0)
+			this.balance=balance;
+	}
+	public String getAccountHolder() {
+		return AccountHolder;
+	}
+	public double getBalance() {
+		return balance;
+	}
+	public void deposit(double amount) {
+		if(amount>0) {
+			balance =balance+amount;
+			System.out.println("Amount deposited");
+		}
+		else {
+			System.out.println("Invalid deposit amount");
+		}
+	}
+	public void withdraw(double amount) {
+		if(amount>0 && amount<=balance) {
+			balance=balance+amount;
+			System.out.println("Withdraw Successful");
+		}
+	}
+}
+class Main {
+	public static void main (String[] args) {
+		BankAccount obj = new BankAccount("xyx",5000);
+		System.out.println(obj.getAccountHolder());
+		System.out.println(obj.getBalance());
+		obj.deposit(2000);
+		System.out.println("Balance after deposit"+obj.getBalance());
+		obj.withdraw(1500);
+		System.out.println("Balance after withdraw "+obj.getBalance());
+	    
+	}
+}
