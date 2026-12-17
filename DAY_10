@@ -16,3 +16,28 @@ class Main{
        f.gen2();
     }
 }
+2.MULITILEVEL INHERITANCE:
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+
+class Son extends Father{
+    void gen3(){
+        System.out.println("Dimond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+       Son s=new Son();
+       s.gen1();
+       s.gen2();
+       s.gen3();
+    }
+}
