@@ -41,3 +41,37 @@ class Main{
        s.gen3();
     }
 }
+3.MULTILEVE INHERITANCE:
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+
+class Son extends Father{
+    void gen3(){
+        System.out.println("Dimond");
+    }
+}
+class Main{
+    public static void main (String[] args){
+        System.out.println("Multilevel Inheritance");
+        System.out.println("Son Property:");
+        Son s=new Son();
+       s.gen3();
+       s.gen2();
+       s.gen1();
+       System.out.println("Father Property:");
+       Father f=new Father();
+       f.gen2();
+       f.gen1();
+       System.out.println("Grandfather Property:");
+       Grandfather g=new Grandfather();
+       g.gen1();
+    }
+}
