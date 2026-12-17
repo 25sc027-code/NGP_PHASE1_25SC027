@@ -151,3 +151,57 @@ class Main{
        m.gen1();
     }
 }
+6.FINAL KEYWORD METHOD:
+class Grandfah{
+    void gen1()
+    {
+        System.out.println("NARAYANASWAMY");
+    }
+}
+ final class Fah extends Grandfah{
+     void gen2()
+    {
+        System.out.println("SUBRAMANIAN");
+    }
+}
+class Son extends Fah{
+    void gen3()
+    {
+        System.out.println("Fahh fahh funk");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("SON PROPERTIES");
+        Son s=new Son();
+        s.gen1();
+        s.gen3();
+        System.out.println("FATHER PROPERTIES");
+        Fah f=new Fah();
+        f.gen1();
+    }
+}
+7.FINAL KEYWORD CLASS:       
+final class 
+import java.util.*;
+class Main{
+    int prin;
+    int rate;
+    int time;
+    Main(int p, int r, int t){
+        this.prin =p;
+        this.rate = r;
+        this.time = t;
+    }
+    void simpleInterest(){
+        System.out.print("Simple Interest: " + (prin*rate*time)/100);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int p = sc.nextInt();
+        int r = sc.nextInt();
+        int t = sc.nextInt();
+        Main obj = new Main(p,r,t);
+        obj.simpleInterest();
+    }
+}
