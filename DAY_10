@@ -205,7 +205,7 @@ class Main{
         obj.simpleInterest();
     }
 }
-8.
+8.GETTER & SETTER METHOD:
 import java.util.*;
 class BankAccount {
 	private String AccountHolder;
@@ -248,4 +248,31 @@ class Main {
 		System.out.println("Balance after withdraw "+obj.getBalance());
 	    
 	}
+}
+9.SUPER KEYWORD:
+import java.util.*;
+class A{
+    int a=5;
+
+A(){
+    System.out.println("Super Class Constructor");}
+}
+class B extends A{
+    int b=10;
+
+B(){
+    super();
+    System.out.println("Sub Class Constructor");
+}
+void display(){
+    System.out.println("Sub class display method ");
+    System.out.println("super class variable:"+super.a);
+}
+    
+}
+class Main{
+    public static void main(String[] args){
+        B obj=new B();
+        obj.display();
+    }
 }
