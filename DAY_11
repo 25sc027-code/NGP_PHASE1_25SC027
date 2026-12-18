@@ -199,8 +199,5 @@ class Main{
         e.CalculateArea(l,b,h);
         Triangle t=new  Triangle();
         t.CalculateArea(d,h);
-        
-        
-        
-    }
+         }
 }
