@@ -201,7 +201,7 @@ class Main{
         t.CalculateArea(d,h);
          }
 }
-ABSTRACT KEYWORD:
+7.ABSTRACT KEYWORD:
 abstract class Vehicle{
     abstract void start();
 }
@@ -221,5 +221,27 @@ class Main{
      c.start();
      Bike b=new Bike();
      b.start();
+    }
+}
+8.INTERFACE KEYWORD:
+import java.util.*;
+interface Camera{
+    void photo();
+}
+interface music{
+    void playsongs();
+}
+class Oppo implements Camera,music{
+public void photo(){
+    System.out.println("Clarity of picture.");
+}
+public void playsongs(){
+    System.out.println("Clear sound of lyrics.");
+}}
+class Main{
+    public static void main (String[] args) {
+    Oppo o=new Oppo();
+    o.photo();
+    o.playsongs();
     }
 }
