@@ -175,3 +175,188 @@ class Main{
         System.out.println(obj.lastIndexOf(10));
     }
 }    
+11.ADDINNG ELEMENT IN FIRST:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        Scanner sc=new  Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        obj.addFirst(5);
+        System.out.println(obj);
+    }
+}    
+12.ADDING ELEMENT I LAST:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        Scanner sc=new  Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        obj.addLast(5);
+        System.out.println(obj);
+    }
+}    
+13.TO GET THE FIRST INDEX VALUE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        Scanner sc=new  Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        System.out.println(obj.getFirst());
+    }
+}    
+14.TO GET THE LAST INDEX VALUE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        Scanner sc=new  Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        System.out.println(obj.getLast());
+    }
+}    
+15.SET THE VALUE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        Scanner sc=new  Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        obj.set(2,50);
+        System.out.println(obj);
+    }
+}    
+16.REMOVE FIRST ELEMENT:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        Scanner sc=new  Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        obj.removeFirst();
+        System.out.println(obj);
+    }
+}    
+17.REMOVE LAST ELEMENT:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        Scanner sc=new  Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        obj.removeLast();
+        System.out.println(obj);
+    }
+}    
+18.SIZE OF LIST:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        Scanner sc=new  Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        System.out.println(obj.size());
+    }
+}    
+19.CLEAR OPERATION:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        Scanner sc=new  Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        obj.clear();
+        Syste
+        m.out.println(obj);
+    }
+}    
+20.isEMPTY:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        Scanner sc=new  Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+    }
+} 
+21.A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
+
+80
+90
+75
+60
+85
+
+
+Expected Output
+Student Marks:
+
+80
+90
+75
+60
+85
+
+Total Marks: 390
+Average Marks: 78.0
+
+ANSWER:
+import java.util.*;
+class Student{
+    public static void main (String[] args) {
+        Scanner sc=new  Scanner(System.in);
+        int n=sc.nextInt();
+        ArrayList<Integer> m=new ArrayList<Integer>();
+        int total=0;
+        System.out.print("Enter 5 subjects marks: ");
+        for(int i=0;i<n;i++)
+        {
+        m.add(sc.nextInt());
+        }
+        for(int marks:m){
+            System.out.println(marks+" ");
+            total+=marks;
+        }
+        System.out.println();
+        double avg=(double)(total/n);
+        System.out.println(avg);
+    }
+}    
