@@ -100,7 +100,7 @@ class Main{
         System.out.println(obj);
     }
 }  
-8.
+8.ARRAYLIST TO FIND THE SIZE:
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -120,5 +120,31 @@ class Main{
         obj.remove(Integer.valueOf(100));
         System.out.println(obj);
         System.out.println(obj.size());
+    }
+}    
+9.ARRAYLIST TO FIND EMPTY LIST:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new  Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));
+        System.out.println(obj);
+        System.out.println(obj.size());
+        System.out.println(obj.contains(10));
+        obj.clear();
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
     }
 }    
