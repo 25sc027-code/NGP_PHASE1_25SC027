@@ -1,1 +1,139 @@
-
+1.HASHSET ADD ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        System.out.println(hs);
+    }
+}
+2.HASHSET REMOVE ELEMENT:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(20);
+        System.out.println(hs);
+    }
+}
+3.HASHSET IF ELEMENTS CONTAINS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(20);
+        System.out.println(hs.contains(20));
+    }
+}
+4.HASHSET SIZE OF LIST ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(20);
+        System.out.println(hs.size());
+    }
+}
+5.HASHSET FIND EMPTY SET OUTPUT AS BOOLEAN:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(20);
+        System.out.println(hs.isEmpty());
+    }
+}
+6.HASHSET clear() OUTPUT AS EMPTY SET:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(20);
+        hs.clear();
+        System.out.println(hs);
+    }
+}
+7.HASHSET addALL():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        HashSet<Integer> hs2=new HashSet<Integer>();
+        hs2.add(40);
+        hs2.add(50);
+        hs.addAll(hs2);
+        System.out.println(hs);
+    }
+}
+8.HASHSET removeALL():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        HashSet<Integer> hs2=new HashSet<Integer>();
+        hs2.add(20);
+        hs2.add(10);
+        hs.removeAll(hs2);
+        System.out.println(hs);
+    }
+}
+9.HASHSET reatainAll() OUTPUT AS RETAIN ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        HashSet<Integer> hs2=new HashSet<Integer>();
+        hs2.add(20);
+        hs2.add(10);
+        hs.retainAll(hs2);
+        System.out.println(hs);
+    }
+}
+10.HASHSET ITERATOR OUTPUT AS ITREATING KEY:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        Iterator<Integer> it=hs.iterator();
+        System.out.println(it);
+    }
+}
