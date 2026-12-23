@@ -83,3 +83,19 @@ public static void main (String[] args) {
     
   }
 }
+6.PRODUCT OF EACH DIGITS:
+import java.util.*;
+class Main{
+    static int pd(int n){
+       if(n==0)
+       return 1;
+       int res=pd(n/10);
+       return res*(n%10);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int ans=pd(n);
+        System.out.print(ans+" ");
+    }
+}
