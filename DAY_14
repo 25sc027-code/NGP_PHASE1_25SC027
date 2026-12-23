@@ -83,7 +83,7 @@ public static void main (String[] args) {
     
   }
 }
-6.PRODUCT OF EACH DIGITS:
+6.PRODUCT OF EACH DIGITS OF NATURAL NUMBERS:
 import java.util.*;
 class Main{
     static int pd(int n){
