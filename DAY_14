@@ -99,3 +99,18 @@ class Main{
         System.out.print(ans+" ");
     }
 }
+7.POWER OF NUMBERS:
+import java.util.*;
+class Main{
+    static int pow(int x,int n){
+        if(n==0)
+        return 1;
+        return x*pow(x,n-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int p=sc.nextInt();
+        int b=sc.nextInt();
+        System.out.print(pow(p,b));
+    }
+}
