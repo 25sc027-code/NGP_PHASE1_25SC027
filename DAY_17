@@ -219,6 +219,273 @@ class Main
         m.display();
     }
 }
+4.CIRCULAR SINGLY LINKED LIST INSERT AT POSITION:
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+    }
+}
+
+class Main
+{
+    Node head, tail;
+
+    void insert(int d)
+    {
+        Node n = new Node(d);
+
+        if(head == null)
+        {
+            head = n;
+            tail = n;
+            tail.next = head;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+            tail.next = head;
+        }
+    }
+
+    void insertAtPosition(int d, int pos)
+    {
+        Node n = new Node(d);
+
+        if(pos == 1)
+        {
+            if(head == null)
+            {
+                head = n;
+                tail = n;
+                tail.next = head;
+            }
+            else
+            {
+                n.next = head;
+                head = n;
+                tail.next = head;
+            }
+            return;
+        }
+
+        Node temp = head;
+
+        for(int i = 1; i < pos - 1 && temp != tail; i++)
+        {
+            temp = temp.next;
+        }
+
+        if(temp == tail && pos > 2 && head == tail)
+        {
+            System.out.print("Invalid position");
+            return;
+        }
+
+        if(temp == tail && pos > 2)
+        {
+            System.out.print("Invalid position");
+            return;
+        }
+
+        n.next = temp.next;
+        temp.next = n;
+
+        if(temp == tail)
+        {
+            tail = n;
+        }
+    }
+
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+
+        Node temp = head;
+
+        do
+        {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+        while(temp != head);
+    }
+
+    public static void main(String[] args)
+    {
+        Scanner x = new Scanner(System.in);
+        Main ob = new Main();
+
+        int d = x.nextInt();
+
+        while(d != -1)
+        {
+            ob.insert(d);
+            d = x.nextInt();
+        }
+
+        int value = x.nextInt();
+        int pos = x.nextInt();
+
+        ob.insertAtPosition(value, pos);
+
+        ob.display();
+    }
+}
+5.CIRCULAR DOUBLY LINKED INSERT AT POSITION:
+
+import java.util.*;
+
+class Node
+{
+    int data;
+    Node next, prev;
+
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+        this.prev = null;
+    }
+}
+
+class Main
+{
+    Node head, tail;
+
+    void insert(int d)
+    {
+        Node n = new Node(d);
+
+        if(head == null)
+        {
+            head = n;
+            tail = n;
+            head.next = head;
+            head.prev = head;
+        }
+        else
+        {
+            tail.next = n;
+            n.prev = tail;
+            n.next = head;
+            head.prev = n;
+            tail = n;
+        }
+    }
+
+    void insertAtPosition(int d, int pos)
+    {
+        Node n = new Node(d);
+
+        if(pos < 1)
+        {
+            System.out.print("Invalid position");
+            return;
+        }
+
+        if(pos == 1)
+        {
+            if(head == null)
+            {
+                head = n;
+                tail = n;
+                head.next = head;
+                head.prev = head;
+            }
+            else
+            {
+                n.next = head;
+                n.prev = tail;
+                head.prev = n;
+                tail.next = n;
+                head = n;
+            }
+            return;
+        }
+
+        if(head == null)
+        {
+            System.out.print("Invalid position");
+            return;
+        }
+
+        Node temp = head;
+        int i = 1;
+
+        while(i < pos - 1 && temp.next != head)
+        {
+            temp = temp.next;
+            i++;
+        }
+
+        if(i != pos - 1)
+        {
+            System.out.print("Invalid position");
+            return;
+        }
+
+        n.next = temp.next;
+        n.prev = temp;
+        temp.next.prev = n;
+        temp.next = n;
+
+        if(temp == tail)
+        {
+            tail = n;
+        }
+    }
+
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("List is empty");
+            return;
+        }
+
+        Node temp = head;
+
+        do
+        {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+        while(temp != head);
+    }
+
+    public static void main(String[] args)
+    {
+        Scanner x = new Scanner(System.in);
+        Main m = new Main();
+
+        int d = x.nextInt();
+
+        while(d != -1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+
+        int value = x.nextInt();
+        int pos = x.nextInt();
+
+        m.insertAtPosition(value, pos);
+
+        m.display();
+    }
+}
 
 
 
