@@ -1,5 +1,5 @@
 1.CIRCULAR DOUBLY LINKED LIST:
-mport java.util.*;
+import java.util.*;
 class Node{
     int data;
     Node next,prev;
