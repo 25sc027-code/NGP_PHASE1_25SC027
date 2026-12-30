@@ -1,1 +1,168 @@
-
+1.STACK BASICS:
+import java.util.*;
+class Stack{
+    int n;
+    int arr[];
+    int top;
+    Stack(int size){
+        this.n=size;
+        arr=new int[size];
+        this.top=-1;
+    }
+    void push(int d){
+      if(top==n-1){
+          System.out.print("Stack is overflow");
+          return;
+      }  
+      arr[++top]=d;
+      System.out.print(arr[top]+" ");
+    }
+    void pop(){
+      if(top==-1)
+      {
+          System.out.print("Stack is underflow");
+          return;
+      }
+      System.out.print(arr[top]+" ");
+      top--;
+    }
+    void peek(){
+       if(top==-1){
+           System.out.print("Stack is underflow");
+           return;
+       } 
+       System.out.print(arr[top]+" ");
+    }
+    void display(){
+       if(top==-1){
+           System.out.print("Stack is underflow");
+           return;
+       }
+       for(int i=top;i>=0;i--)
+       System.out.print(arr[i]+" ");
+       System.out.println();
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int size=sc.nextInt();
+        Stack s=new Stack(size);
+        while(true){
+            System.out.println("1.push");
+            System.out.println("2.pop");
+            System.out.println("3.peek");
+            System.out.println("4.display");
+            System.out.println("5.exit");
+            System.out.println("Enter the choice");
+            int n=sc.nextInt();
+            switch(n){
+                case 1:
+                    System.out.println("Enter the Element");
+                    int d=sc.nextInt();
+                    s.push(d);
+                    break;
+                case 2:
+                    s.pop();
+                    break;
+                case 3:
+                    s.peek();
+                    break;
+                case 4:
+                    s.display();
+                    break;
+                    
+                case 5:
+                    return;
+                default:
+                System.out.println("Invalid choice");
+            }
+        }
+    }
+}
+2.STACK USING LINKED LIST:
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Stack{
+    private Node top;
+    Stack(){
+       this.top=null;
+    }
+    void push(int d){
+      Node n=new Node(d);
+          n.next=top;
+          top=n;
+          System.out.print(top.data);
+    }
+    void pop(){
+      if(top==null)
+      {
+          System.out.print("Stack is underflow");
+          return;
+      }
+      System.out.print(top.data+" ");
+      top=top.next;
+    }
+    void peek(){
+       if(top==null){
+           System.out.print("Stack is underflow");
+           return;
+       } 
+       System.out.print(top.data+" ");
+    }
+    void display(){
+       if(top==null){
+           System.out.print("Stack is underflow");
+           return;
+       }
+       Node temp=top;
+       while(temp!=null){
+           System.out.print(top.data+" ");
+           temp=temp.next;
+       }
+       System.out.println();
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        Stack s=new Stack();
+        while(true){
+            System.out.println("1.push");
+            System.out.println("2.pop");
+            System.out.println("3.peek");
+            System.out.println("4.display");
+            System.out.println("5.exit");
+            System.out.println("Enter the choice");
+            int n=sc.nextInt();
+            switch(n){
+                case 1:
+                    System.out.println("Enter the Element");
+                    int d=sc.nextInt();
+                    s.push(d);
+                    break;
+                case 2:
+                    s.pop();
+                    break;
+                case 3:
+                    s.peek();
+                    break;
+                case 4:
+                    s.display();
+                    break;
+                    
+                case 5:
+                    return;
+                default:
+                System.out.println("Invalid choice");
+            }
+        }
+    }
+}
